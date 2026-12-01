@@ -113,6 +113,16 @@ Experiments include implementing a basic denoising autoencoder, developing a dee
 
 The deep denoising autoencoder achieved the best reconstruction performance with **0.088734 test BCE loss** and **0.008836 test MSE**, reducing reconstruction errors by **7.49%** and **19.89%**, respectively, compared with the basic model.
 
+### Tutorial 14-A — Named Entity Recognition using Simple RNN (PyTorch)
+
+Implementation and evaluation of a Simple Recurrent Neural Network (RNN) for Named Entity Recognition (NER) using PyTorch.
+
+Experiments include implementing a basic RNN for word-level entity classification, creating a custom dataset containing 48 BIO-annotated sentences, and evaluating entity recognition using token accuracy, entity precision, recall, and F1 score.
+
+The tutorial also investigates the effects of changing RNN hidden units, training epochs, and learning rates across seven model configurations.
+
+The original custom RNN achieved **93.33% test token accuracy** and **91.43% entity-level F1**. The selected hyperparameter configuration achieved **91.11% test token accuracy** and **88.89% entity-level F1**, demonstrating that improved validation loss does not always result in better test performance.
+
 More tutorials will be added throughout the course.
 
 ## Repository Structure
@@ -174,6 +184,10 @@ Deep-Learning-Tutorials/
 │
 ├── Tutorial-13-Denoising-Autoencoders/
 │   ├── DL_Tutorial_13.ipynb
+│   └── README.md
+│
+├── Tutorial-14A-RNN-Named-Entity-Recognition/
+│   ├── DL_Tutorial_14A.ipynb
 │   └── README.md
 │
 └── README.md
