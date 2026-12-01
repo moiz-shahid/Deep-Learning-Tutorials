@@ -123,6 +123,18 @@ The tutorial also investigates the effects of changing RNN hidden units, trainin
 
 The original custom RNN achieved **93.33% test token accuracy** and **91.43% entity-level F1**. The selected hyperparameter configuration achieved **91.11% test token accuracy** and **88.89% entity-level F1**, demonstrating that improved validation loss does not always result in better test performance.
 
+### Tutorial 14-B — English-to-Urdu Translation and Baby Name Generation using RNN (PyTorch)
+
+Implementation and evaluation of Recurrent Neural Networks for English-to-Urdu machine translation and character-level baby name generation using PyTorch.
+
+Experiments include implementing a Simple RNN encoder-decoder architecture, creating a custom dataset containing 48 English–Urdu sentence pairs, and investigating the effects of hidden units, training epochs, and learning rates across seven model configurations.
+
+The tutorial also includes developing a character-level, one-to-many RNN for baby name generation using a dataset of 100 unique names and evaluating temperature-based sampling.
+
+The original translation model achieved **100% teacher-forced training token accuracy** on 12 sentence pairs. However, the custom translation model achieved **36.11% test token accuracy** and **0% generated sentence exact match**, highlighting the challenges of limited training data and vocabulary coverage.
+
+The baby name generator achieved **70.64% training character accuracy** and successfully generated recognizable names. Increasing sampling temperature improved output diversity, although all generated names were present in the training dataset.
+
 More tutorials will be added throughout the course.
 
 ## Repository Structure
@@ -188,6 +200,10 @@ Deep-Learning-Tutorials/
 │
 ├── Tutorial-14A-RNN-Named-Entity-Recognition/
 │   ├── DL_Tutorial_14A.ipynb
+│   └── README.md
+│
+├── Tutorial-14B-RNN-English-Urdu-Translation/
+│   ├── DL_Tutorial_14B.ipynb
 │   └── README.md
 │
 └── README.md
