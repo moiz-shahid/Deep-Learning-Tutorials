@@ -135,7 +135,15 @@ The original translation model achieved **100% teacher-forced training token acc
 
 The baby name generator achieved **70.64% training character accuracy** and successfully generated recognizable names. Increasing sampling temperature improved output diversity, although all generated names were present in the training dataset.
 
-More tutorials will be added throughout the course.
+### Tutorial 15 — Long Short-Term Memory (LSTM) using PyTorch
+
+Implementation and evaluation of Long Short-Term Memory (LSTM) networks for Google stock-price forecasting and IMDb movie-review sentiment classification using PyTorch.
+
+Experiments include predicting Google closing prices from 60-day historical sequences, comparing a two-layer LSTM with a Simple RNN and a persistence baseline, and training an LSTM sentiment classifier on 10,000 IMDb training reviews with 2,000 validation and 2,000 test reviews.
+
+For stock-price forecasting, the Simple RNN achieved **$27.3419 test MAE** compared with the LSTM's **$28.1504 test MAE**. The persistence baseline performed best with **$1.8837 test MAE**, highlighting the difficulty both neural models had generalizing to later stock-price levels.
+
+For sentiment analysis, the LSTM achieved **76.50% test accuracy**, **74.63% precision**, **80.30% recall**, and **77.36% F1 score** on held-out IMDb reviews.
 
 ## Repository Structure
 
@@ -204,6 +212,13 @@ Deep-Learning-Tutorials/
 │
 ├── Tutorial-14B-RNN-English-Urdu-Translation/
 │   ├── DL_Tutorial_14B.ipynb
+│   └── README.md
+├── Tutorial-14B-RNN-English-Urdu-Translation/
+│   ├── DL_Tutorial_14B.ipynb
+│   └── README.md
+│
+├── Tutorial-15-LSTM/
+│   ├── DL_Tutorial_15.ipynb
 │   └── README.md
 │
 └── README.md
