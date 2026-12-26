@@ -145,6 +145,16 @@ For stock-price forecasting, the Simple RNN achieved **$27.3419 test MAE** compa
 
 For sentiment analysis, the LSTM achieved **76.50% test accuracy**, **74.63% precision**, **80.30% recall**, and **77.36% F1 score** on held-out IMDb reviews.
 
+### Tutorial 16 — Ablation and Sensitivity Analysis (Neural Network Classifier)
+
+Implementation of ablation studies and sensitivity analyses to evaluate the importance of model components, hyperparameters, and input features using scikit-learn and PyTorch.
+
+The original experiments use an MLP classifier on the Wisconsin Breast Cancer dataset, including component-removal studies, learning-rate and regularization sweeps, random-seed and input-noise robustness, and permutation importance. The full MLP achieved **97.54% mean 5-fold cross-validation accuracy**. Removing feature scaling decreased accuracy by **4.74 percentage points**.
+
+Instructor Task 1 compares removing the first and second hidden layers: the single-layer **(16,)** MLP achieved **98.418% CV accuracy**, compared with **97.539%** for the full **(32, 16)** model. Task 2 varies first-layer neurons across 8, 16, 32, 64, and 128, with **(128, 16)** achieving the highest observed mean accuracy of **97.715%**.
+
+Task 3 applies ablation and sensitivity analysis to the IMDb sentiment-classification LSTM from Tutorial 15. Removing Dropout decreased validation accuracy by **5.80 percentage points**, and freezing embeddings decreased it by **1.70 points**. The selected full LSTM achieved **75.20% test accuracy**, **76.81% precision**, **72.20% recall**, and **74.43% F1 score** on 1,000 held-out reviews.
+
 ## Repository Structure
 
 ```text
@@ -219,6 +229,10 @@ Deep-Learning-Tutorials/
 │
 ├── Tutorial-15-LSTM/
 │   ├── DL_Tutorial_15.ipynb
+│   └── README.md
+│
+├── Tutorial-16-Ablation-Sensitivity-Analysis/
+│   ├── DL_Tutorial_16.ipynb
 │   └── README.md
 │
 └── README.md
